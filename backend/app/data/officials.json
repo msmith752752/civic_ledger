@@ -1,0 +1,18 @@
+[
+  {
+    "id": "vi-lyles",
+    "name": "Vi Lyles",
+    "role": "Mayor of Charlotte",
+    "jurisdiction": "Charlotte, NC",
+    "source_name": "City of Charlotte Mayor Page",
+    "source_url": "https://www.charlottenc.gov/City-Government/Leadership/Mayor"
+  },
+  {
+    "id": "charlotte-city-council",
+    "name": "Charlotte City Council",
+    "role": "Municipal legislative body",
+    "jurisdiction": "Charlotte, NC",
+    "source_name": "City of Charlotte City Council Page",
+    "source_url": "https://www.charlottenc.gov/City-Government/Leadership/City-Council"
+  }
+]

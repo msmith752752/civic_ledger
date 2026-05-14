@@ -1,0 +1,30 @@
+[
+  {
+    "id": "i77-support-rescinded-2026-05-12",
+    "date": "2026-05-12",
+    "official_or_body": "Charlotte City Council",
+    "topic": "Transportation",
+    "record_type": "Council action",
+    "headline": "Charlotte City Council voted to rescind support for I-77 South toll lanes in current form",
+    "prior_statement": "Prior regional support existed for the I-77 South toll lanes project through CRTPO/NCDOT planning activity.",
+    "recent_action": "Charlotte City Council voted 6-5 to rescind its support for the project in its current form.",
+    "neutral_classification": "Policy-position difference identified",
+    "context": "The city council vote does not by itself terminate the project because CRTPO has authority over the regional transportation plan.",
+    "source_name": "Axios Charlotte",
+    "source_url": "https://www.axios.com/local/charlotte/2026/05/12/city-council-rescinds-i77-support-crtpo"
+  },
+  {
+    "id": "data-center-moratorium-2026-05-11",
+    "date": "2026-05-11",
+    "official_or_body": "Charlotte City Council",
+    "topic": "Land use / technology infrastructure",
+    "record_type": "Upcoming council action",
+    "headline": "Charlotte City Council prepared to consider 150-day data center moratorium",
+    "prior_statement": "Charlotte zoning rules currently allow data centers in multiple zoning districts without additional city approval.",
+    "recent_action": "Council prepared a temporary moratorium proposal to pause new data center approvals while reviewing regulations.",
+    "neutral_classification": "Policy review activity identified",
+    "context": "The proposal would pause new approvals but would not affect already permitted projects.",
+    "source_name": "Axios Charlotte",
+    "source_url": "https://www.axios.com/local/charlotte/2026/05/11/data-center-moratorium-city-council-ai-150"
+  }
+]
