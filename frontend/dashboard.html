@@ -12,10 +12,77 @@
 
 <div class="container">
 
-    <div class="header">
-        <h1>Civic Ledger</h1>
-        <p>Charlotte Accountability Feed</p>
-    </div>
+    <header class="hero-header">
+
+        <div class="hero-left">
+            <h1>Civic Ledger</h1>
+
+            <p class="hero-subtitle">
+                Evidence-first accountability records for Uptown Charlotte and public leadership activity.
+            </p>
+
+            <div class="last-updated">
+                Last Updated:
+                <span id="last-updated-time">Loading...</span>
+            </div>
+        </div>
+
+        <div class="hero-right">
+            <div class="principles-card">
+
+                <h3>Civic Ledger Principles</h3>
+
+                <ul>
+                    <li>Evidence-first reporting</li>
+                    <li>No partisan scoring</li>
+                    <li>Source-backed records</li>
+                    <li>Context preserved</li>
+                    <li>Users form conclusions</li>
+                </ul>
+
+            </div>
+        </div>
+
+    </header>
+
+    <section class="stats-row">
+
+        <div class="stat-card">
+            <div class="stat-label">Tracked Issues</div>
+            <div class="stat-value" id="issue-count">0</div>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-label">Topics</div>
+            <div class="stat-value" id="topic-count">0</div>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-label">Entities</div>
+            <div class="stat-value" id="entity-count">0</div>
+        </div>
+
+    </section>
+
+    <section class="filter-section">
+
+        <button class="filter-btn active" data-topic="All">
+            All
+        </button>
+
+        <button class="filter-btn" data-topic="Public Safety">
+            Public Safety
+        </button>
+
+        <button class="filter-btn" data-topic="Transportation">
+            Transportation
+        </button>
+
+        <button class="filter-btn" data-topic="Public Leadership">
+            Public Leadership
+        </button>
+
+    </section>
 
     <div id="feed-container"></div>
 

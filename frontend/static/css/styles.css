@@ -7,23 +7,121 @@ body {
 }
 
 .container {
-    max-width: 980px;
+    max-width: 1050px;
     margin: auto;
 }
 
-.header {
+.hero-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 22px;
     margin-bottom: 28px;
+    align-items: stretch;
 }
 
-.header h1 {
-    font-size: 42px;
-    margin: 0 0 6px 0;
+.hero-left {
+    flex: 1;
+}
+
+.hero-left h1 {
+    font-size: 48px;
+    margin: 0 0 10px 0;
     letter-spacing: -0.04em;
 }
 
-.header p {
-    color: #9ca3af;
+.hero-subtitle {
+    color: #cbd5e1;
+    max-width: 700px;
+    line-height: 1.6;
+    margin-bottom: 14px;
+}
+
+.last-updated {
+    color: #93c5fd;
+    font-size: 14px;
+}
+
+.principles-card {
+    background: linear-gradient(180deg, #182235 0%, #111827 100%);
+    border: 1px solid #263246;
+    border-radius: 18px;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+}
+
+.principles-card h3 {
+    margin-top: 0;
+    color: #93c5fd;
+    font-size: 15px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.principles-card ul {
+    padding-left: 18px;
     margin: 0;
+}
+
+.principles-card li {
+    margin-bottom: 10px;
+    color: #d1d5db;
+    line-height: 1.5;
+}
+
+.stats-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 26px;
+}
+
+.stat-card {
+    background: linear-gradient(180deg, #182235 0%, #111827 100%);
+    border: 1px solid #263246;
+    border-radius: 16px;
+    padding: 22px;
+}
+
+.stat-label {
+    color: #9ca3af;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 10px;
+}
+
+.stat-value {
+    font-size: 34px;
+    font-weight: bold;
+    color: #f9fafb;
+}
+
+.filter-section {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    background: #111827;
+    color: #d1d5db;
+    border: 1px solid #334155;
+    border-radius: 999px;
+    padding: 10px 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.filter-btn:hover {
+    border-color: #60a5fa;
+}
+
+.filter-btn.active {
+    background: #2563eb;
+    border-color: #2563eb;
+    color: white;
 }
 
 .feed-card {
@@ -61,7 +159,7 @@ body {
 
 .summary {
     color: #d1d5db;
-    line-height: 1.55;
+    line-height: 1.6;
     margin-bottom: 22px;
 }
 
@@ -140,7 +238,23 @@ body {
     border-color: #60a5fa;
 }
 
+@media (max-width: 850px) {
+
+    .hero-header {
+        flex-direction: column;
+    }
+
+    .principles-card {
+        width: auto;
+    }
+
+    .stats-row {
+        grid-template-columns: 1fr;
+    }
+}
+
 @media (max-width: 700px) {
+
     body {
         padding: 18px;
     }
@@ -149,7 +263,7 @@ body {
         grid-template-columns: 1fr;
     }
 
-    .header h1 {
-        font-size: 34px;
+    .hero-left h1 {
+        font-size: 38px;
     }
 }
