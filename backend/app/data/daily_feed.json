@@ -1,30 +1,103 @@
 [
   {
-    "id": "i77-support-rescinded-2026-05-12",
-    "date": "2026-05-12",
-    "official_or_body": "Charlotte City Council",
-    "topic": "Transportation",
-    "record_type": "Council action",
-    "headline": "Charlotte City Council voted to rescind support for I-77 South toll lanes in current form",
-    "prior_statement": "Prior regional support existed for the I-77 South toll lanes project through CRTPO/NCDOT planning activity.",
-    "recent_action": "Charlotte City Council voted 6-5 to rescind its support for the project in its current form.",
-    "neutral_classification": "Policy-position difference identified",
-    "context": "The city council vote does not by itself terminate the project because CRTPO has authority over the regional transportation plan.",
-    "source_name": "Axios Charlotte",
-    "source_url": "https://www.axios.com/local/charlotte/2026/05/12/city-council-rescinds-i77-support-crtpo"
+    "id": "uptown-charlotte-safety-public-concern-2026-05",
+    "issue_title": "Uptown Charlotte Safety Concerns",
+    "location": "Uptown Charlotte",
+    "topic": "Public Safety",
+    "status": "Monitoring",
+    "summary": "Public concern continues around safety and street conditions in Uptown Charlotte. Civic Ledger is tracking public concerns, official safety initiatives, institutional responses, and source-backed updates.",
+    "entities": [
+      "CMPD",
+      "Charlotte City Council",
+      "City of Charlotte",
+      "Center City Partners",
+      "First Citizens",
+      "Uptown employers and property stakeholders"
+    ],
+    "timeline": [
+      {
+        "date": "2025-12-04",
+        "event_type": "Official action",
+        "description": "CMPD announced a multi-agency safety initiative focused on increasing police presence and enforcement in Uptown and other areas with repeated violence and criminal behavior."
+      },
+      {
+        "date": "2026-04-16",
+        "event_type": "Official report",
+        "description": "CMPD reported first-quarter 2026 overall crime reductions, citing partnerships and proactive policing."
+      },
+      {
+        "date": "2026-05-15",
+        "event_type": "Community concern",
+        "description": "Public social video raised concerns about visible street conditions and safety near an Uptown office corridor associated with First Citizens."
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "CMPD multi-agency safety initiative",
+        "source_url": "https://www.charlottenc.gov/cmpd/News-Information/Newsroom/CMPD-Launches-New-Multi-Agency-Safety-Initiative-12.4"
+      },
+      {
+        "source_name": "CMPD first-quarter 2026 crime report",
+        "source_url": "https://www.charlottenc.gov/cmpd/News-Information/Newsroom/CMPD-Reports-First%E2%80%91Quarter-Crime-Reductions-Driven-by-Partnerships-and-Proactive-Policing"
+      }
+    ]
   },
   {
-    "id": "data-center-moratorium-2026-05-11",
-    "date": "2026-05-11",
-    "official_or_body": "Charlotte City Council",
-    "topic": "Land use / technology infrastructure",
-    "record_type": "Upcoming council action",
-    "headline": "Charlotte City Council prepared to consider 150-day data center moratorium",
-    "prior_statement": "Charlotte zoning rules currently allow data centers in multiple zoning districts without additional city approval.",
-    "recent_action": "Council prepared a temporary moratorium proposal to pause new data center approvals while reviewing regulations.",
-    "neutral_classification": "Policy review activity identified",
-    "context": "The proposal would pause new approvals but would not affect already permitted projects.",
-    "source_name": "Axios Charlotte",
-    "source_url": "https://www.axios.com/local/charlotte/2026/05/11/data-center-moratorium-city-council-ai-150"
+    "id": "charlotte-naacp-interim-mayor-comments-2026-05",
+    "issue_title": "Interim Mayor Selection Controversy",
+    "location": "Charlotte, NC",
+    "topic": "Public Leadership",
+    "status": "Tracking statements",
+    "summary": "Public reporting documented backlash after Charlotte-Mecklenburg NAACP president Corine Mack made comments opposing appointment of a non-Black interim mayor after Mayor Vi Lyles' resignation.",
+    "entities": [
+      "Charlotte-Mecklenburg NAACP",
+      "Charlotte City Council",
+      "Mayor Vi Lyles",
+      "Charlotte residents"
+    ],
+    "timeline": [
+      {
+        "date": "2026-05-13",
+        "event_type": "Public statement controversy",
+        "description": "WBTV reported that Corine Mack made controversial comments warning against appointing a non-Black interim mayor."
+      },
+      {
+        "date": "2026-05-13",
+        "event_type": "Public response",
+        "description": "Reporting noted public criticism and debate over whether interim mayor selection should focus on qualifications, representation, or both."
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "WBTV report",
+        "source_url": "https://www.wbtv.com/2026/05/13/charlotte-naacp-president-makes-controversial-post-warning-against-appointing-non-black-interim-mayor/"
+      }
+    ]
+  },
+  {
+    "id": "i77-support-rescinded-2026-05-12",
+    "issue_title": "I-77 South Toll Lanes Support Rescinded",
+    "location": "Charlotte, NC",
+    "topic": "Transportation",
+    "status": "Monitoring",
+    "summary": "Charlotte City Council voted to rescind support for the I-77 South toll lanes project in its current form. The vote created a policy-position difference within broader regional transportation planning.",
+    "entities": [
+      "Charlotte City Council",
+      "CRTPO",
+      "NCDOT"
+    ],
+    "timeline": [
+      {
+        "date": "2026-05-12",
+        "event_type": "Council action",
+        "description": "Charlotte City Council voted 6-5 to rescind support for the project in its current form."
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "Axios Charlotte",
+        "source_url": "https://www.axios.com/local/charlotte/2026/05/12/city-council-rescinds-i77-support-crtpo"
+      }
+    ]
   }
 ]
