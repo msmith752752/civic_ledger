@@ -11,6 +11,8 @@ body {
     margin: auto;
 }
 
+/* ── Hero ──────────────────────────────────────────────────── */
+
 .hero-header {
     display: flex;
     justify-content: space-between;
@@ -19,9 +21,7 @@ body {
     align-items: stretch;
 }
 
-.hero-left {
-    flex: 1;
-}
+.hero-left { flex: 1; }
 
 .hero-left h1 {
     font-size: 48px;
@@ -47,7 +47,7 @@ body {
     border-radius: 18px;
     padding: 20px;
     width: 300px;
-    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.25);
 }
 
 .principles-card h3 {
@@ -69,9 +69,11 @@ body {
     line-height: 1.5;
 }
 
+/* ── Stats ─────────────────────────────────────────────────── */
+
 .stats-row {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 18px;
     margin-bottom: 26px;
 }
@@ -97,6 +99,8 @@ body {
     color: #f9fafb;
 }
 
+/* ── Filters ───────────────────────────────────────────────── */
+
 .filter-section {
     display: flex;
     gap: 12px;
@@ -112,11 +116,10 @@ body {
     padding: 10px 16px;
     cursor: pointer;
     transition: 0.2s;
+    font-size: 14px;
 }
 
-.filter-btn:hover {
-    border-color: #60a5fa;
-}
+.filter-btn:hover { border-color: #60a5fa; }
 
 .filter-btn.active {
     background: #2563eb;
@@ -124,13 +127,15 @@ body {
     color: white;
 }
 
+/* ── Feed card ─────────────────────────────────────────────── */
+
 .feed-card {
     background: linear-gradient(180deg, #182235 0%, #111827 100%);
     border: 1px solid #263246;
     padding: 24px;
     border-radius: 18px;
     margin-bottom: 22px;
-    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.25);
 }
 
 .card-meta {
@@ -193,10 +198,9 @@ body {
     font-size: 13px;
 }
 
-.timeline {
-    display: grid;
-    gap: 14px;
-}
+/* ── Timeline ──────────────────────────────────────────────── */
+
+.timeline { display: grid; gap: 14px; }
 
 .timeline-item {
     display: grid;
@@ -214,15 +218,15 @@ body {
     font-weight: bold;
 }
 
-.timeline-body strong {
-    color: #f9fafb;
-}
+.timeline-body strong { color: #f9fafb; }
 
 .timeline-body p {
     color: #cbd5e1;
     margin: 6px 0 0 0;
     line-height: 1.5;
 }
+
+/* ── Sources ───────────────────────────────────────────────── */
 
 .source-link {
     color: #bfdbfe;
@@ -234,36 +238,94 @@ body {
     font-size: 13px;
 }
 
-.source-link:hover {
-    border-color: #60a5fa;
+.source-link:hover { border-color: #60a5fa; }
+
+/* ── Statements ────────────────────────────────────────────── */
+
+.statements { display: grid; gap: 14px; }
+
+.statement-card {
+    background: #0a111e;
+    border: 1px solid #1e2d45;
+    border-radius: 14px;
+    padding: 16px;
+}
+
+.statement-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+.statement-entity {
+    font-size: 13px;
+    font-weight: bold;
+    color: #93c5fd;
+}
+
+.statement-date {
+    font-size: 12px;
+    color: #64748b;
+}
+
+.statement-quote {
+    font-size: 14px;
+    color: #e5e7eb;
+    line-height: 1.6;
+    border-left: 3px solid #2563eb;
+    padding-left: 12px;
+    margin: 0 0 12px 0;
+    font-style: italic;
+}
+
+.statement-outcome {
+    font-size: 13px;
+    color: #94a3b8;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.statement-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+/* Status badges */
+.status-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.status-pending     { background: #1e2d3d; color: #60a5fa; border: 1px solid #2d4a6a; }
+.status-fulfilled   { background: #0d2218; color: #34d399; border: 1px solid #1a4d35; }
+.status-partial     { background: #2a1e08; color: #fbbf24; border: 1px solid #5a3e10; }
+.status-unfulfilled { background: #2a0e0e; color: #f87171; border: 1px solid #5a1e1e; }
+
+/* ── Responsive ────────────────────────────────────────────── */
+
+@media (max-width: 900px) {
+    .stats-row { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 850px) {
-
-    .hero-header {
-        flex-direction: column;
-    }
-
-    .principles-card {
-        width: auto;
-    }
-
-    .stats-row {
-        grid-template-columns: 1fr;
-    }
+    .hero-header { flex-direction: column; }
+    .principles-card { width: auto; }
 }
 
-@media (max-width: 700px) {
-
-    body {
-        padding: 18px;
-    }
-
-    .timeline-item {
-        grid-template-columns: 1fr;
-    }
-
-    .hero-left h1 {
-        font-size: 38px;
-    }
+@media (max-width: 600px) {
+    body { padding: 18px; }
+    .stats-row { grid-template-columns: 1fr; }
+    .timeline-item { grid-template-columns: 1fr; }
+    .hero-left h1 { font-size: 38px; }
 }

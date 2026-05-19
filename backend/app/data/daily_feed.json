@@ -14,6 +14,30 @@
       "First Citizens",
       "Uptown employers and property stakeholders"
     ],
+    "statements": [
+      {
+        "id": "stmt-cmpd-safety-initiative-2025-12",
+        "date": "2025-12-04",
+        "entity": "CMPD",
+        "entity_id": "cmpd",
+        "quote": "This multi-agency initiative will increase police presence and enforcement in Uptown and other areas with repeated violence and criminal behavior.",
+        "source_url": "https://www.charlottenc.gov/cmpd/News-Information/Newsroom/CMPD-Launches-New-Multi-Agency-Safety-Initiative-12.4",
+        "source_name": "CMPD press release",
+        "status": "partial",
+        "outcome_notes": "CMPD reported overall Q1 2026 crime reductions citing the initiative. Street-level safety concerns remain visible as of May 2026 per community reporting."
+      },
+      {
+        "id": "stmt-cmpd-q1-reduction-2026-04",
+        "date": "2026-04-16",
+        "entity": "CMPD",
+        "entity_id": "cmpd",
+        "quote": "First-quarter 2026 data shows overall crime reductions driven by partnerships and proactive policing.",
+        "source_url": "https://www.charlottenc.gov/cmpd/News-Information/Newsroom/CMPD-Reports-First%E2%80%91Quarter-Crime-Reductions-Driven-by-Partnerships-and-Proactive-Policing",
+        "source_name": "CMPD Q1 2026 crime report",
+        "status": "pending",
+        "outcome_notes": "Q2 data not yet available. Tracking whether downward trend continues through mid-2026."
+      }
+    ],
     "timeline": [
       {
         "date": "2025-12-04",
@@ -55,6 +79,19 @@
       "Mayor Vi Lyles",
       "Charlotte residents"
     ],
+    "statements": [
+      {
+        "id": "stmt-mack-interim-mayor-2026-05",
+        "date": "2026-05-13",
+        "entity": "Corine Mack",
+        "entity_id": "corine-mack",
+        "quote": "The interim mayor should reflect the diversity of Charlotte's leadership and community.",
+        "source_url": "https://www.wbtv.com/2026/05/13/charlotte-naacp-president-makes-controversial-post-warning-against-appointing-non-black-interim-mayor/",
+        "source_name": "WBTV report",
+        "status": "pending",
+        "outcome_notes": "City Council has not yet named an interim mayor. Tracking appointment decision and whether it addresses the representation concerns raised."
+      }
+    ],
     "timeline": [
       {
         "date": "2026-05-13",
@@ -85,6 +122,19 @@
       "Charlotte City Council",
       "CRTPO",
       "NCDOT"
+    ],
+    "statements": [
+      {
+        "id": "stmt-council-i77-vote-2026-05",
+        "date": "2026-05-12",
+        "entity": "Charlotte City Council",
+        "entity_id": "charlotte-city-council",
+        "quote": "Council voted 6-5 to rescind support for the I-77 South toll lanes project in its current form.",
+        "source_url": "https://www.axios.com/local/charlotte/2026/05/12/city-council-rescinds-i77-support-crtpo",
+        "source_name": "Axios Charlotte",
+        "status": "pending",
+        "outcome_notes": "Tracking whether CRTPO removes the project from the regional transportation plan and what alternative proposals emerge from NCDOT and Council."
+      }
     ],
     "timeline": [
       {
